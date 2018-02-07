@@ -1,4 +1,2 @@
-Welcome to the quickphp wiki!
-Quick 基于mvc模式编写得框架，集成Redis，mongodb，ElasticSearch，H-ui后台框架，Twig模板引擎
-下载之后直接访问 http://localhost
+Welcome to the quickphp wiki
 
